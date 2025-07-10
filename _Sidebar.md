@@ -1,5 +1,6 @@
 # General Links:
 * [[Home]]
+* [[String formatting]]
 * [[For developers]]
 
 # Syntax:
