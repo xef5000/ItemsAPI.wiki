@@ -38,6 +38,13 @@ tasks {
 Once the API is properly installed and shaded into your plugin, here's how you can use the API:
 
 ```java
-ConfigurationSection itemSection = getConfig().getConfigurationSection("items");
+ConfigurationSection itemSection = getConfig().getConfigurationSection("item");
 ItemStack item = ItemsAPI.fromConfiguration(itemSection);
 ```
+
+Example of the "item" section in the config:
+```yaml
+item:
+  material: stone
+```
+This would return one stone block
