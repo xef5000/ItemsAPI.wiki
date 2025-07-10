@@ -7,3 +7,4 @@
 * [[Syntax]]
 * [[Material|Syntax/Material]]
 * [[Name|Syntax/Name]]
+* [[Lore|Syntax/Lore]]
