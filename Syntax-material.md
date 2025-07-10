@@ -35,3 +35,17 @@ item:
 item:
   material: "nexo:key"
 ```
+
+### Plugin - Oraxen
+
+```yaml
+item:
+  material: "oraxen:key"
+```
+
+### Plugin - MMOItems
+
+```yaml
+item:
+  material: "mmoitems:type:id"
+```
