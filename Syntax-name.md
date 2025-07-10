@@ -11,4 +11,4 @@ item:
 
 Any string.
 
-Supports [[String formatting]
+Supports [[String formatting]]
