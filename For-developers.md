@@ -32,3 +32,12 @@ tasks {
     }
 }
 ```
+
+# API Usage
+
+Once the API is properly installed and shaded into your plugin, here's how you can use the API:
+
+```java
+ConfigurationSection itemSection = getConfig().getConfigurationSection("items");
+ItemStack item = ItemsAPI.fromConfiguration(itemSection);
+```
