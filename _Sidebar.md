@@ -1,2 +1,2 @@
 # Syntax:
-* [[Syntax/Material|Material]]
+* [[Material|Syntax/Material]]
