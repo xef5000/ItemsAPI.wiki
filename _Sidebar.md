@@ -3,4 +3,5 @@
 * [[For developers]]
 
 # Syntax:
+* [[Syntax]]
 * [[Material|Syntax/Material]]
