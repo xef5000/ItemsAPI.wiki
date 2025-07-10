@@ -9,13 +9,13 @@ Some parameters are required, some parameters are optional.
 
 # Required parameters
 
-* material
+* [[material|Syntax/Material]]
 
 # Optional parameters
 
-* name
-* lore
-* amount
+* [[name|Syntax/Name]]
+* [[lore|Syntax/Lore]]
+* [[amount|Syntax/Amount]]
 * enchants
 * unbreakable
 * flags
