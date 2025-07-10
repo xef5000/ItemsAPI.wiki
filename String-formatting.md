@@ -1,13 +1,14 @@
 # ItemsAPI string formatting
 
 Strings passed through the API (name, lore) will receive the string formatting. Its purpose is to colorize strings
-### Color
 
 Color code character: `&`
 
 Hex color: `&#RRGGBB`
 
 Gradient: `<gradient:#RRGGBB:#RRGGBB>text</gradient>`
+
+### Color
 
 ```yaml
 item:
