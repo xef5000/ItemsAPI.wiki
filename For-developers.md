@@ -48,3 +48,23 @@ item:
   material: stone
 ```
 This would return one stone block
+
+### Every item must have its own section
+
+**Example 1: GUI configuration**
+```yaml
+gui:
+  title: "test"
+  rows: 3
+  items:
+    10:
+      material: stone
+      name: '&cClose'
+      lore:
+        - '&7Close the GUI'
+```
+In Example 1, the item must be loaded from "gui.items.10". To load this item, you would use:
+```java
+ConfigurationSection itemSection = getConfig().getConfigurationSection("gui.items.10");
+ItemStack item = ItemsAPI.fromConfiguration(itemSection);
+```
