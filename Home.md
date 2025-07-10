@@ -7,8 +7,10 @@ Welcome to the ItemsAPI wiki!
 
 # Features
 * Supports color, hex and gradients
-* Supports 2 plugins
+* Supports 4 plugins
 
 ## Supported plugins
-* ItemsAdder
-* Nexo
+- ItemsAdder
+- Nexo
+- Oraxen
+- MMOItems
