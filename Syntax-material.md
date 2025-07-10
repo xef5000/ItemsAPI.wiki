@@ -13,16 +13,25 @@ Possible values can be found here: https://hub.spigotmc.org/javadocs/spigot/org/
 
 This field is case-insensitive.
 
-### ItemsAdder
+This field supports various plugins.
+
+### Base64 Player heads
 
 ```yaml
 item:
-  material: itemsadder:namespace:key
+  material: "base64:data"
 ```
 
-### Nexo
+### Plugin - ItemsAdder
 
 ```yaml
 item:
-  material: nexo:key
+  material: "itemsadder:namespace:key"
+```
+
+### Plugin - Nexo
+
+```yaml
+item:
+  material: "nexo:key"
 ```
