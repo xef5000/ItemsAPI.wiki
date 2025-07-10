@@ -10,3 +10,5 @@ item:
 ## Values
 
 Any string.
+
+Supports [[String formatting]
