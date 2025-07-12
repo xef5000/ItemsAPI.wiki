@@ -1,5 +1,5 @@
 # For developers
-Requires Java 17
+Requires Java 21
 
 Replace "VERSION" with the Jitpack version
 
@@ -8,7 +8,7 @@ Replace "VERSION" with the Jitpack version
 __Gradle__:
 ```groovy
 plugins {
-  id 'com.github.johnrengelman.shadow' version '8.1.1'
+  id 'com.gradleup.shadow' version '8.3.0'
 }
 
 repositories {
