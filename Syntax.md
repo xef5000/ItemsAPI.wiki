@@ -13,6 +13,7 @@ Some parameters are required, some parameters are optional.
 
 # Optional parameters
 
+* [[components|Syntax/Components]]
 * [[name|Syntax/Name]]
 * [[lore|Syntax/Lore]]
 * [[amount|Syntax/Amount]]
