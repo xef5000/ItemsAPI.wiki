@@ -22,6 +22,26 @@ item:
     minecraft:custom_name: '{"text":"Modern Name","color":"gold","italic":false}'
 ```
 
+## Values
+
+The components parameter is a map where the key is the Vanilla Component ID and the value is the data for that component.
+A full list of all possible Component IDs and their data formats can be found on the [Official Minecraft Wiki](https://www.google.com/url?sa=E&q=https%3A%2F%2Fminecraft.wiki%2Fw%2FData_component_format).
+The data for a component value can be one of two types:
+
+1. JSON
+Used for complex data like text with colors, fonts, and events. The value must be valid JSON.
+```yaml
+minecraft:custom_name: {"text":"JSON Formatted Name","color":"red"}
+```
+
+2. YAML
+Since YAML is a superset of JSON, it can be used to represent JSON
+```yaml
+minecraft:custom_name:
+  text: YAML Formatted Name
+  color: red
+```
+
 ## Example usage
 
 ```yaml
