@@ -49,3 +49,10 @@ item:
 item:
   material: "mmoitems:type:id"
 ```
+
+### Plugin - HeadDatabase
+
+```yaml
+item:
+  material: "hdb:id"
+```
