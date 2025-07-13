@@ -19,7 +19,7 @@ item:
   name: "&cLegacy Name"
   components:
     # This modern name will BE USED because it is inside the components block.
-    minecraft:custom_name: '{"text":"Modern Name","color":"gold","italic":false}'
+    minecraft:custom_name: {"text":"Modern Name","color":"gold","italic":false}
 ```
 
 ## Values
