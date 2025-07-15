@@ -7,7 +7,7 @@ Welcome to the ItemsAPI wiki!
 
 # Features
 * Supports color, hex and gradients
-* Supports 5 plugins
+* Supports 11+ plugins
 
 ## Supported plugins
 - ItemsAdder
@@ -19,5 +19,5 @@ Welcome to the ItemsAPI wiki!
 - ExecutableItems
 - QualityArmor
 - Nova
-- Eco (Suite of plugin)
+- Eco (EcoScrolls, EcoArmor, EcoCrates, EcoItems, EcoMobs, EcoPets, Reforges, Talismans, StatTrackers, etc.)
 - WildTools
