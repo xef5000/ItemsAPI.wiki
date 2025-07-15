@@ -15,3 +15,9 @@ Welcome to the ItemsAPI wiki!
 - Oraxen
 - MMOItems
 - HeadDatabase
+- MythicMobs
+- ExecutableItems
+- QualityArmor
+- Nova
+- Eco (Suite of plugin)
+- WildTools
