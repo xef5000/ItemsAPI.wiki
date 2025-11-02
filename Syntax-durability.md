@@ -1,5 +1,6 @@
 # Durability parameter
 type: `optional`
+Note: Durability is inverted. Setting `durability=5` will take away 5 durability from the item.
 
 Example usage:
 ```yaml
@@ -11,4 +12,4 @@ item:
 
 Integer
 
-Default: `0`
+Default: `0` (max durability)
