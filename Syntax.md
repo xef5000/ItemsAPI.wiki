@@ -21,3 +21,4 @@ Some parameters are required, some parameters are optional.
 * [[unbreakable|Syntax/unbreakable]]
 * [[flags|Syntax/flags]]
 * [[custom-model-data|Syntax/custom-model-data]]
+* [[durability|Syntax/durability]]
