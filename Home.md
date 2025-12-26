@@ -4,6 +4,7 @@ Welcome to the ItemsAPI wiki!
 * [[Syntax]]
 * [[String formatting]]
 * [[For developers]]
+* [[Currency]]
 
 # Features
 * Supports color, hex and gradients
