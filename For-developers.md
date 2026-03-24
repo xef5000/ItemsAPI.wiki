@@ -35,7 +35,7 @@ tasks {
 
 Then, in plugin.yml, add the softdependencies:
 ```yaml
-softdepend: [ItemsAdder, Nexo, Oraxen, MMOItems, HeadDatabase, MythicMobs, ExecutableItems, QualityArmor, Nova, EcoScrolls, EcoArmor, EcoCrates, EcoItems, EcoMobs, EcoPets, Reforges, Talismans, StatTrackers, WildTools, BeastTokens, CoinsEngine, ExcellentEconomy, PlaceholderAPI, PlayerPoints, SuperMobCoins, TokenEnchant, TokenManager, UltraEconomy, Vault]
+softdepend: [ItemsAdder, Nexo, Oraxen, MMOItems, HeadDatabase, MythicMobs, ExecutableItems, QualityArmor, Nova, EcoScrolls, EcoArmor, EcoCrates, EcoItems, EcoMobs, EcoPets, Reforges, Talismans, StatTrackers, WildTools, BeastTokens, CoinsEngine, ExcellentEconomy, PlaceholderAPI, PlayerPoints, RedisEconomy, SuperMobCoins, TokenEnchant, TokenManager, UltraEconomy, Vault]
 ```
 
 # API Usage
