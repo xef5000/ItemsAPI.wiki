@@ -8,17 +8,29 @@ Welcome to the ItemsAPI wiki!
 
 # Features
 * Supports color, hex and gradients
-* Supports 11+ plugins
+* Supports 20+ plugins
 
-## Supported plugins
-- ItemsAdder
-- Nexo
-- Oraxen
-- MMOItems
-- HeadDatabase
-- MythicMobs
-- ExecutableItems
-- QualityArmor
-- Nova
-- Eco (EcoScrolls, EcoArmor, EcoCrates, EcoItems, EcoMobs, EcoPets, Reforges, Talismans, StatTrackers, etc.)
-- WildTools
+# Supported plugins
+
+| Plugin Name | Category |
+| :--- | :--- |
+| ItemsAdder | Item |
+| Nexo | Item |
+| Oraxen | Item |
+| MMOItems | Item |
+| HeadDatabase | Item |
+| MythicMobs | Item |
+| ExecutableItems | Item |
+| QualityArmor | Item |
+| Nova | Item |
+| Eco Series | Item |
+| WildTools | Item |
+| BeastTokens | Economy |
+| CoinsEngine | Economy |
+| Custom (PAPI) | Economy |
+| PlayerPoints | Economy |
+| SuperMobCoins | Economy |
+| TokenEnchant | Economy |
+| TokenManager | Economy |
+| UltraEconomy | Economy |
+| Vault | Economy |
