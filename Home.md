@@ -29,6 +29,7 @@ Welcome to the ItemsAPI wiki!
 | CoinsEngine | Economy |
 | Custom (PAPI) | Economy |
 | PlayerPoints | Economy |
+| RedisEconomy | Economy |
 | SuperMobCoins | Economy |
 | TokenEnchant | Economy |
 | TokenManager | Economy |
