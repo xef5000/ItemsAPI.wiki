@@ -33,6 +33,11 @@ tasks {
 }
 ```
 
+Then, in plugin.yml, add the softdependencies:
+```yaml
+softdepend: [ItemsAdder, Nexo, Oraxen, MMOItems, HeadDatabase, MythicMobs, ExecutableItems, QualityArmor, Nova, EcoScrolls, EcoArmor, EcoCrates, EcoItems, EcoMobs, EcoPets, Reforges, Talismans, StatTrackers, WildTools, BeastTokens, CoinsEngine, ExcellentEconomy, PlaceholderAPI, PlayerPoints, SuperMobCoins, TokenEnchant, TokenManager, UltraEconomy, Vault]
+```
+
 # API Usage
 
 Once the API is properly installed and shaded into your plugin, here's how you can use the API:
