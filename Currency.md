@@ -35,6 +35,7 @@ What currency integration should be used for currencies?
 
 **Options**:
 - Vault
+- Xp
 - PlayerPoints
 - CoinsEngine
 - TokenManager
